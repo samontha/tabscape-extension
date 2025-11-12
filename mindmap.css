@@ -1,0 +1,71 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, sans-serif;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+#sidebar {
+  width: 260px;
+  background: #fafafa;
+  border-right: 1px solid #ddd;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#sidebar h1 {
+  margin: 0 0 10px;
+}
+
+#sidebar section {
+  margin-top: 16px;
+}
+
+#task-list, #session-list {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Canvas */
+#canvas-container {
+  flex: 1;
+  background: #f0f2f5;
+  overflow: scroll;
+  position: relative;
+}
+
+.tab-node {
+  position: absolute;
+  width: 220px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  cursor: grab;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.tab-node .title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tab-node .url {
+  font-size: 11px;
+  color: #666;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

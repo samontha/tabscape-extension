@@ -1,0 +1,18 @@
+{
+    "$schema": "https://json.schemastore.org/chrome-manifest.json",
+    "name" : "TabScape Extension",
+    "description" : "Organize current tabs into a visual workspace with task-based groups and saved sessions.",
+    "version" : "0.1",
+    "manifest_version" : 3,
+    "permissions" : [
+        "tabs",
+        "storage"
+    ],
+    "background" : {
+        "service_worker" : "background.js",
+        "type" : "module"
+    },
+    "action" : {
+        "default_title" : "Open TabScape"
+    }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TabScape</title>
+  <link rel="stylesheet" href="mindmap.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <h1>TabScape</h1>
+      <section>
+        <h2>Tasks</h2>
+        <div id="task-list"></div>
+        <div id="task-controls">
+          <input id="task-input" type="text" placeholder="New task name..." />
+          <button id="add-task-btn">Add</button>
+        </div>
+      </section>
+      <section>
+        <h2>Sessions</h2>
+        <div id="session-list"></div>
+        <input id="session-input" type="text" placeholder="Session name..." />
+        <button id="save-session-btn">Save Session</button>
+        <button id="save-session-btn">New Session</button>
+      </section>
+    </aside>
+    <main id="canvas-container">
+      <div id="canvas"></div>
+    </main>
+  </div>
+  <script type="module" src="mindmap.js"></script>
+</body>
+</html>
