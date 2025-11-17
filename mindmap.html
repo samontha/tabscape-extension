@@ -1,34 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8" />
-  <title>TabScape</title>
   <link rel="stylesheet" href="mindmap.css" />
 </head>
+
 <body>
+
   <div id="app">
-    <aside id="sidebar">
+    
+    <!-- LEFT SIDEBAR -->
+    <div id="sidebar">
+
       <h1>TabScape</h1>
+
+      <!-- TASKS -->
       <section>
         <h2>Tasks</h2>
+        <input id="task-input" placeholder="New task..." />
+        <button id="add-task-btn">Add Task</button>
         <div id="task-list"></div>
-        <div id="task-controls">
-          <input id="task-input" type="text" placeholder="New task name..." />
-          <button id="add-task-btn">Add</button>
-        </div>
       </section>
+
+      <!-- SESSIONS -->
       <section>
         <h2>Sessions</h2>
-        <div id="session-list"></div>
-        <input id="session-input" type="text" placeholder="Session name..." />
+
+        <input id="session-input" placeholder="Session name..." />
         <button id="save-session-btn">Save Session</button>
-        <button id="save-session-btn">New Session</button>
+        <button id="new-session-btn">New Session</button>
+
+        <div id="session-list"></div>
+
+        <div id="session-actions">
+          <button id="global-rename-session-btn">Rename</button>
+          <button id="global-delete-session-btn">Delete</button>
+        </div>
       </section>
-    </aside>
-    <main id="canvas-container">
+
+    </div>
+
+    <!-- RIGHT CANVAS -->
+    <div id="canvas-container">
       <div id="canvas"></div>
-    </main>
+    </div>
+
   </div>
-  <script type="module" src="mindmap.js"></script>
+
+  <script src="mindmap.js"></script>
+
 </body>
 </html>

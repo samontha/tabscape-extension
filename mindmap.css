@@ -12,26 +12,100 @@ html, body {
 
 /* Sidebar */
 #sidebar {
-  width: 260px;
+  width: 300px;
   background: #fafafa;
   border-right: 1px solid #ddd;
   padding: 16px;
   box-sizing: border-box;
+  overflow-y: auto;
 }
 
 #sidebar h1 {
-  margin: 0 0 10px;
+  margin: 0 0 16px;
 }
 
-#sidebar section {
-  margin-top: 16px;
+#sidebar h2 {
+  font-size: 14px;
+  margin: 14px 0 8px;
+  opacity: 0.9;
 }
 
-#task-list, #session-list {
-  margin-top: 8px;
+#session-actions button {
+  margin-right: 6px;
+  margin-top: 6px;
+}
+
+#task-list,
+#session-list {
+  margin-top: 6px;
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+/* Session list row */
+.session-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.session-row.selected .session-name-btn {
+  background: #cce7ff;
+}
+
+/* Pastel Session Button */
+.session-name-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ffd6e8, #ffecef);
+  color: #4b3d4f;
+  font-weight: 600;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  max-width: 180px;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition: all 0.2s ease;
+}
+
+.session-name-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Global Rename/Delete */
+#global-rename-session-btn {
+  background: #fff3b0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+#global-delete-session-btn {
+  background: #ffb0b0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Task pills */
+.task-pill {
+  background: #e5e8ff;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.task-pill.active {
+  background: #cbd3ff;
 }
 
 /* Canvas */
@@ -42,6 +116,13 @@ html, body {
   position: relative;
 }
 
+#canvas {
+  position: relative;
+  min-width: 2000px;
+  min-height: 2000px;
+}
+
+/* Tab node */
 .tab-node {
   position: absolute;
   width: 220px;
@@ -49,23 +130,11 @@ html, body {
   border-radius: 12px;
   border: 1px solid #ccc;
   padding: 8px;
-  cursor: grab;
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 .tab-node .title {
   font-weight: 600;
-  margin-bottom: 4px;
-  font-size: 13px;
   white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.tab-node .url {
-  font-size: 11px;
-  color: #666;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
